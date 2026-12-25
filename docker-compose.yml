@@ -57,7 +57,7 @@ services:
       DATABASE_URL: postgres://postgres:postgres@auth-postgres:5432/authdb
       REDIS_URL: redis://auth-redis:6379
       KAFKA_BROKER: auth-kafka:9092
-      JWT_SECRET: 01aee198bd1475f54ba9fbc7663430a8e659d8755b550fcb322008f0f66d3719
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET}
       JWT_EXPIRES_IN: 24h
       LOG_LEVEL: debug
       ALLOWED_ORIGINS: http://localhost:3000,http://localhost:3001,http://localhost:3002,http://localhost:8000,http://localhost:8001,http://localhost:8002,http://localhost:8003,http://localhost:8004

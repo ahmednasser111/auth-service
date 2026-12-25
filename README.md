@@ -1,6 +1,6 @@
 # Auth Service Microservice
 
-A production-ready authentication and authorization microservice built with Node.js, TypeScript, PostgreSQL, Redis, and Kafka.
+Authentication service for [Loopwire](https://github.com/ahmednasser111/loopwire), a chat app. It registers users, issues JWTs and publishes user events to Kafka. Built with Node.js, TypeScript, PostgreSQL and Redis.
 
 ## 🚀 Features
 
@@ -273,18 +273,7 @@ Published when a new user successfully registers:
 
 ## 🧪 Testing
 
-Run tests:
-
-```bash
-# Run all tests
-npm test
-
-# Run tests with coverage
-npm run test:coverage
-
-# Run tests in watch mode
-npm run test:watch
-```
+There are no automated tests yet. The Postman collection in this repo covers the endpoints for manual checks.
 
 ## 🔧 Development
 
